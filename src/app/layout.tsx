@@ -3,24 +3,25 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ajith M | Full Stack Engineer",
+    default: "Ajith M | AI & Generative AI Engineer",
     template: "%s | Ajith M",
   },
   description:
-    "Portfolio of Ajith M, a Full Stack Engineer specializing in .NET Core, React.js, Angular, and AWS.",
+    "Portfolio of Ajith M, an AI Engineer specializing in Generative AI, LLMs, RAG, AI agents, Python, FastAPI, LangChain, and Google Vertex AI Gemini.",
+  keywords: ["AI Engineer", "Generative AI Engineer", "LLM Engineer", "RAG Engineer", "AI Agent Developer", "Python Developer", "FastAPI Developer", "Ajith M"],
   metadataBase: new URL("https://ajith-portfolio.vercel.app"),
   openGraph: {
-    title: "Ajith M | Full Stack Engineer",
+    title: "Ajith M | AI & Generative AI Engineer",
     description:
-      "Portfolio of Ajith M, a Full Stack Engineer specializing in .NET Core, React.js, Angular, and AWS.",
+      "AI Engineer building Generative AI, LLM, RAG, and multi-agent applications with Python, FastAPI, LangChain, and Vertex AI Gemini.",
     type: "website",
     url: "/",
   },
   twitter: {
     card: "summary",
-    title: "Ajith M | Full Stack Engineer",
+    title: "Ajith M | AI & Generative AI Engineer",
     description:
-      "Portfolio of Ajith M, a Full Stack Engineer specializing in .NET Core, React.js, Angular, and AWS.",
+      "AI Engineer building Generative AI, LLM, RAG, and multi-agent applications.",
   },
 };
 

@@ -5,13 +5,13 @@ export function ProjectsSection() {
     <section id="projects" className="section section-dark">
       <div className="container">
         <div className="section-intro">
-          <p className="section-kicker">04 / Projects · 7 professional applications</p>
-          <h2>Professional projects, shared safely.</h2>
-          <p>Seven applications across healthcare and enterprise workflows, described at a high level to respect confidentiality.</p>
+          <p className="section-kicker">04 / Projects · AI and enterprise applications</p>
+          <h2>Intelligent systems grounded in real workflows.</h2>
+          <p>Flagship Generative AI work and selected healthcare and enterprise applications, shared at a responsible level of detail.</p>
         </div>
         <div className="project-grid all-projects-grid">
           {portfolioProjects.map((project) => (
-            <article className="project-card" key={project.title}>
+            <article className={`project-card${project.featured ? " project-card-featured" : ""}`} key={project.title}>
               <p className="project-label">{project.group}</p>
               <p className="project-category">{project.category}</p>
               <h3>{project.title}</h3>
@@ -30,7 +30,7 @@ export function ProjectsSection() {
                   <div><h4>Technology stack</h4><ul className="tags">{project.technologies.map((technology) => <li key={technology}>{technology}</li>)}</ul></div>
                 </div>
               </details>
-              <p className="confidential">Details are generalized to respect confidentiality.</p>
+              <p className="confidential">{project.featured ? "Awarded 3rd place in an organization-level hackathon." : "Details are limited to non-confidential contributions."}</p>
             </article>
           ))}
         </div>
